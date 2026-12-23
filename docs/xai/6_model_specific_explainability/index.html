@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Model-Specific Explainability | Jawad Alaoui</title><meta property="og:title" content="Model-Specific Explainability" />
-<meta property="og:description" content="Model-Specific Explainability" />
+<title>Model-Specific Explainability · Explainability in AI | Jawad Alaoui</title><meta property="og:title" content="Model-Specific Explainability" />
+<meta property="og:description" content="Using a model&#39;s internal structure to explain it: tree importance, TCAV concepts, saliency maps, Grad-CAM, LRP, and DeepLIFT." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/xai/6_model_specific_explainability/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Model-Specific Explainability">
+<meta name="description" content="Using a model&#39;s internal structure to explain it: tree importance, TCAV concepts, saliency maps, Grad-CAM, LRP, and DeepLIFT.">
 <link rel="canonical" href="https://jawad.dev/docs/xai/6_model_specific_explainability/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -810,8 +811,8 @@ L_{\mathrm{Grad\text{-}CAM}}^c = \mathrm{ReLU}\!\left(\sum_k \alpha_k^c A^k\righ
 \]<p>So we first estimate how important each feature map \(A^k\) is for class \(c\), then combine those maps into one class-specific heatmap.</p>
 <p>Here the lecture visual is useful because Grad-CAM is not just a formula; the appeal is the heatmap itself.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_grad_cam.png" data-dark="https://jawad.dev/images/Grad-CAM%20highlights%20the%20image%20regions%20that%20most%20support%20a%20target%20class.">
-  <img src="https://jawad.dev/images/xai_grad_cam.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_grad_cam.png" data-dark="https://jawad.dev/images/xai_grad_cam.png">
+  <img src="https://jawad.dev/images/xai_grad_cam.png" alt="Grad-CAM highlights the image regions that most support a target class.">
 </picture>
 
 <h2 id="lrp-and-deeplift" class=link_owner>

@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Introduction and Partitioning | Jawad Alaoui</title><meta property="og:title" content="Introduction and Partitioning" />
-<meta property="og:description" content="Introduction and Partitioning" />
+<title>Introduction and Partitioning · Decision Trees | Jawad Alaoui</title><meta property="og:title" content="Introduction and Partitioning" />
+<meta property="og:description" content="How decision trees work for classification and regression: partitioning the feature space, what a leaf predicts, and their main limits." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/tree/1_introduction_and_partitioning/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Introduction and Partitioning">
+<meta name="description" content="How decision trees work for classification and regression: partitioning the feature space, what a leaf predicts, and their main limits.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/tree/1_introduction_and_partitioning/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -762,8 +763,8 @@
 <li>A <strong>leaf</strong> stores the final prediction.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_tree_structure.png" data-dark="https://jawad.dev/images/A%20decision%20tree%20represented%20as%20a%20sequence%20of%20feature-based%20questions.">
-  <img src="https://jawad.dev/images/decision_tree_structure.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_tree_structure.png" data-dark="https://jawad.dev/images/decision_tree_structure.png">
+  <img src="https://jawad.dev/images/decision_tree_structure.png" alt="A decision tree represented as a sequence of feature-based questions.">
 </picture>
 
 <p>For classification, the leaf outputs a class. For regression, the leaf outputs a numeric value such as a local mean.</p>
@@ -782,8 +783,8 @@ R_{\text{left}} = \{x : x_j \leq t_j\},
 R_{\text{right}} = \{x : x_j > t_j\}.
 \]<p>Applying this rule recursively creates a set of <strong>axis-aligned regions</strong>. Each leaf corresponds to one region of the feature space, so the tree behaves like a piecewise model.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_tree_partition.png" data-dark="https://jawad.dev/images/Axis-aligned%20regions%20produced%20by%20recursive%20tree%20splits.">
-  <img src="https://jawad.dev/images/decision_tree_partition.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_tree_partition.png" data-dark="https://jawad.dev/images/decision_tree_partition.png">
+  <img src="https://jawad.dev/images/decision_tree_partition.png" alt="Axis-aligned regions produced by recursive tree splits.">
 </picture>
 
 <p>This is why trees can model nonlinear boundaries without writing interaction terms by hand.</p>

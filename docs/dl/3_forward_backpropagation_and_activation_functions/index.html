@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Forward, Backpropagation, and Activation Functions | Jawad Alaoui</title><meta property="og:title" content="Forward, Backpropagation, and Activation Functions" />
-<meta property="og:description" content="Forward, Backpropagation, and Activation Functions" />
+<title>Forward, Backpropagation, and Activation Functions · Deep Learning | Jawad Alaoui</title><meta property="og:title" content="Forward, Backpropagation, and Activation Functions" />
+<meta property="og:description" content="From one neuron to a network: forward propagation, backpropagation of gradients, and how to choose activation functions." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/dl/3_forward_backpropagation_and_activation_functions/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Forward, Backpropagation, and Activation Functions">
+<meta name="description" content="From one neuron to a network: forward propagation, backpropagation of gradients, and how to choose activation functions.">
 <link rel="canonical" href="https://jawad.dev/docs/dl/3_forward_backpropagation_and_activation_functions/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -748,8 +749,8 @@
 <li>an <strong>output layer</strong>.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_nn_representation.png" data-dark="https://jawad.dev/images/A%20neural%20network%20is%20organized%20into%20input,%20hidden,%20and%20output%20layers.">
-  <img src="https://jawad.dev/images/dl_nn_representation.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_nn_representation.png" data-dark="https://jawad.dev/images/dl_nn_representation.png">
+  <img src="https://jawad.dev/images/dl_nn_representation.png" alt="A neural network is organized into input, hidden, and output layers.">
 </picture>
 
 <p>Deep networks simply repeat this pattern with more hidden layers.</p>
@@ -790,8 +791,8 @@ A^{[l]} = g^{[l]}(Z^{[l]})
 <li>update parameters with gradient descent.</li>
 </ol>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_backpropagation_gradients.png" data-dark="https://jawad.dev/images/Backpropagation%20sends%20gradient%20information%20backward%20through%20the%20network.">
-  <img src="https://jawad.dev/images/dl_backpropagation_gradients.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_backpropagation_gradients.png" data-dark="https://jawad.dev/images/dl_backpropagation_gradients.png">
+  <img src="https://jawad.dev/images/dl_backpropagation_gradients.png" alt="Backpropagation sends gradient information backward through the network.">
 </picture>
 
 <p>This is the engine that makes neural networks trainable.</p>
@@ -812,8 +813,8 @@ A^{[l]} = g^{[l]}(Z^{[l]})
 <li><strong>Leaky ReLU</strong>: keeps a small slope for negative values and reduces dead-neuron issues</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_activation_functions.png" data-dark="https://jawad.dev/images/Common%20activation%20functions%20used%20in%20neural%20networks.">
-  <img src="https://jawad.dev/images/dl_activation_functions.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_activation_functions.png" data-dark="https://jawad.dev/images/dl_activation_functions.png">
+  <img src="https://jawad.dev/images/dl_activation_functions.png" alt="Common activation functions used in neural networks.">
 </picture>
 
 <p>In practice:</p>

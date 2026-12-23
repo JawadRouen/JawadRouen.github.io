@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Metrics for Regression and Classification | Jawad Alaoui</title><meta property="og:title" content="Metrics for Regression and Classification" />
-<meta property="og:description" content="Metrics for Regression and Classification" />
+<title>Metrics for Regression and Classification · Model Evaluation and Feature Selection | Jawad Alaoui</title><meta property="og:title" content="Metrics for Regression and Classification" />
+<meta property="og:description" content="Choosing evaluation metrics: regression errors, the confusion matrix, ROC and AUC, gain and lift, and domain-specific measures." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/evaluation/2_metrics_for_regression_and_classification/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Metrics for Regression and Classification">
+<meta name="description" content="Choosing evaluation metrics: regression errors, the confusion matrix, ROC and AUC, gain and lift, and domain-specific measures.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/evaluation/2_metrics_for_regression_and_classification/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -783,8 +784,8 @@
 </h2>
 <p>For classification, many common metrics are derived from one table:</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/confusion_matrix.png" data-dark="https://jawad.dev/images/Confusion%20matrix%20with%20true%20positives,%20false%20positives,%20true%20negatives,%20and%20false%20negatives.">
-  <img src="https://jawad.dev/images/confusion_matrix.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/confusion_matrix.png" data-dark="https://jawad.dev/images/confusion_matrix.png">
+  <img src="https://jawad.dev/images/confusion_matrix.png" alt="Confusion matrix with true positives, false positives, true negatives, and false negatives.">
 </picture>
 
 <p>From the confusion matrix we obtain:</p>
@@ -823,8 +824,8 @@ F_1 = \frac{2 \cdot \mathrm{Precision} \cdot \mathrm{Recall}}{\mathrm{Precision}
 </h3>
 <p>The ROC curve plots <strong>true positive rate</strong> against <strong>false positive rate</strong> as the threshold moves.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/roc_curve.png" data-dark="https://jawad.dev/images/ROC%20curve%20illustrating%20threshold%20trade-offs%20and%20the%20area%20under%20the%20curve.">
-  <img src="https://jawad.dev/images/roc_curve.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/roc_curve.png" data-dark="https://jawad.dev/images/roc_curve.png">
+  <img src="https://jawad.dev/images/roc_curve.png" alt="ROC curve illustrating threshold trade-offs and the area under the curve.">
 </picture>
 
 <p>The <strong>AUC</strong> summarizes that curve:</p>

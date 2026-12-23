@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Single Neuron and Loss | Jawad Alaoui</title><meta property="og:title" content="Single Neuron and Loss" />
-<meta property="og:description" content="Single Neuron and Loss" />
+<title>Single Neuron and Loss · Deep Learning | Jawad Alaoui</title><meta property="og:title" content="Single Neuron and Loss" />
+<meta property="og:description" content="The perceptron as a building block: weighted inputs, activation, cross-entropy loss, and gradient descent for a single neuron." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/dl/2_single_neuron_and_loss/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Single Neuron and Loss">
+<meta name="description" content="The perceptron as a building block: weighted inputs, activation, cross-entropy loss, and gradient descent for a single neuron.">
 <link rel="canonical" href="https://jawad.dev/docs/dl/2_single_neuron_and_loss/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -747,8 +748,8 @@ z = w^T x + b
 a = g(z)
 \]<p>This simple structure is the building block of much larger networks.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_perceptron.png" data-dark="https://jawad.dev/images/The%20perceptron%20combines%20inputs,%20weights,%20a%20bias%20term,%20and%20an%20activation%20function.">
-  <img src="https://jawad.dev/images/dl_perceptron.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_perceptron.png" data-dark="https://jawad.dev/images/dl_perceptron.png">
+  <img src="https://jawad.dev/images/dl_perceptron.png" alt="The perceptron combines inputs, weights, a bias term, and an activation function.">
 </picture>
 
 <h2 id="perceptron-versus-logistic-regression" class=link_owner>
@@ -767,8 +768,8 @@ a = g(z)
 \[
 \mathrm{logit}(p) = \log\left(\frac{p}{1-p}\right)
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_logit_sigmoid.png" data-dark="https://jawad.dev/images/The%20logit%20and%20sigmoid%20functions%20connect%20linear%20scores%20to%20probabilities.">
-  <img src="https://jawad.dev/images/dl_logit_sigmoid.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_logit_sigmoid.png" data-dark="https://jawad.dev/images/dl_logit_sigmoid.png">
+  <img src="https://jawad.dev/images/dl_logit_sigmoid.png" alt="The logit and sigmoid functions connect linear scores to probabilities.">
 </picture>
 
 <p>This is a helpful intuition: many neural-network ideas start by extending what we already know from logistic regression.</p>
@@ -809,8 +810,8 @@ w \leftarrow w - \alpha \frac{\partial J}{\partial w},
 b \leftarrow b - \alpha \frac{\partial J}{\partial b}
 \]<p>where \(\alpha\) is the learning rate.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_gradient_descent.png" data-dark="https://jawad.dev/images/Gradient%20descent%20updates%20parameters%20by%20moving%20downhill%20on%20the%20cost%20surface.">
-  <img src="https://jawad.dev/images/dl_gradient_descent.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_gradient_descent.png" data-dark="https://jawad.dev/images/dl_gradient_descent.png">
+  <img src="https://jawad.dev/images/dl_gradient_descent.png" alt="Gradient descent updates parameters by moving downhill on the cost surface.">
 </picture>
 
 <p>The learning rate controls the step size:</p>

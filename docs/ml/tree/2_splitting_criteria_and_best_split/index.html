@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Splitting Criteria and Best Split | Jawad Alaoui</title><meta property="og:title" content="Splitting Criteria and Best Split" />
-<meta property="og:description" content="Splitting Criteria and Best Split" />
+<title>Splitting Criteria and Best Split · Decision Trees | Jawad Alaoui</title><meta property="og:title" content="Splitting Criteria and Best Split" />
+<meta property="og:description" content="Choosing the best split in a decision tree: classification error, Gini index, entropy, and handling categorical variables." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/tree/2_splitting_criteria_and_best_split/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Splitting Criteria and Best Split">
+<meta name="description" content="Choosing the best split in a decision tree: classification error, Gini index, entropy, and handling categorical variables.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/tree/2_splitting_criteria_and_best_split/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -791,8 +792,8 @@ G(R) = 2\hat{p}(1-\hat{p}).
 H(R) = -\sum_{k=1}^{K} \hat{p}_{k \mid R}\log(\hat{p}_{k \mid R}).
 \]<p>Like Gini, entropy is minimized when a node is pure and maximized when class proportions are close to uniform.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/impurity_criteria.png" data-dark="https://jawad.dev/images/Comparison%20of%20classification%20error,%20Gini,%20and%20entropy%20as%20class%20mixing%20changes.">
-  <img src="https://jawad.dev/images/impurity_criteria.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/impurity_criteria.png" data-dark="https://jawad.dev/images/impurity_criteria.png">
+  <img src="https://jawad.dev/images/impurity_criteria.png" alt="Comparison of classification error, Gini, and entropy as class mixing changes.">
 </picture>
 
 <p>In practice:</p>

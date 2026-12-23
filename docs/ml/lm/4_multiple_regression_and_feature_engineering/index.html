@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Multiple Regression and Feature Engineering | Jawad Alaoui</title><meta property="og:title" content="Multiple Regression and Feature Engineering" />
-<meta property="og:description" content="Multiple Regression and Feature Engineering" />
+<title>Multiple Regression and Feature Engineering · Linear modeling | Jawad Alaoui</title><meta property="og:title" content="Multiple Regression and Feature Engineering" />
+<meta property="og:description" content="Multiple regression in matrix form: the normal equation, dummy variables, and encoding categorical predictors for linear models." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/lm/4_multiple_regression_and_feature_engineering/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Multiple Regression and Feature Engineering">
+<meta name="description" content="Multiple regression in matrix form: the normal equation, dummy variables, and encoding categorical predictors for linear models.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/lm/4_multiple_regression_and_feature_engineering/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -841,8 +842,8 @@ x_{i1} = 1 \quad \forall i
 \[
 C_{ij} = \sum_{k=1}^{n} A_{ik} B_{kj}
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/matrix_multiplication.png" data-dark="https://jawad.dev/images/Visual%20example%20of%20matrix%20multiplication">
-  <img src="https://jawad.dev/images/matrix_multiplication.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/matrix_multiplication.png" data-dark="https://jawad.dev/images/matrix_multiplication.png">
+  <img src="https://jawad.dev/images/matrix_multiplication.png" alt="Visual example of matrix multiplication">
 </picture>
 
 <p><strong>Example:</strong></p>
@@ -1033,8 +1034,8 @@ AX = Y \quad \Leftrightarrow \quad X = A^{-1}Y
 <p><strong>Reference category</strong>: Brick (when all dummies are 0)</p>
 <p>The coefficient for each dummy represents the <strong>difference in mean response</strong> compared to the reference category, holding other variables constant.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dummy_encoding.png" data-dark="https://jawad.dev/images/Illustration%20of%20dummy%20variable%20encoding">
-  <img src="https://jawad.dev/images/dummy_encoding.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dummy_encoding.png" data-dark="https://jawad.dev/images/dummy_encoding.png">
+  <img src="https://jawad.dev/images/dummy_encoding.png" alt="Illustration of dummy variable encoding">
 </picture>
 
 <p><strong>Why \(K-1\) and not \(K\)?</strong>
@@ -1081,8 +1082,8 @@ f(X) = x_1 \times x_2
 Y = a_0 + a_1 \, \text{Size} + a_2 \, \text{HasGarden} + a_3 \, (\text{Size} \times \text{HasGarden}) + \varepsilon
 \]<p>The coefficient \(a_3\) tells us how much the <strong>effect of Size on Price changes</strong> when the house has a garden.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/interaction_plot.png" data-dark="https://jawad.dev/images/Visualization%20of%20an%20interaction%20effect">
-  <img src="https://jawad.dev/images/interaction_plot.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/interaction_plot.png" data-dark="https://jawad.dev/images/interaction_plot.png">
+  <img src="https://jawad.dev/images/interaction_plot.png" alt="Visualization of an interaction effect">
 </picture>
 
 <hr>
@@ -1112,8 +1113,8 @@ Y = a_0 + a_1 x + a_2 x^2 + \ldots + a_p x^p + \varepsilon
 \[
 Y = a_0 + a_1 x + a_2 x^2 + \varepsilon
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/polynomial_regression.png" data-dark="https://jawad.dev/images/Comparison%20of%20linear,%20quadratic,%20and%20cubic%20polynomial%20fits">
-  <img src="https://jawad.dev/images/polynomial_regression.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/polynomial_regression.png" data-dark="https://jawad.dev/images/polynomial_regression.png">
+  <img src="https://jawad.dev/images/polynomial_regression.png" alt="Comparison of linear, quadratic, and cubic polynomial fits">
 </picture>
 
 <p><strong>Warning:</strong> High-degree polynomials can lead to <strong>overfitting</strong>. Always validate on held-out data.</p>

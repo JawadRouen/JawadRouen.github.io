@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Regularization, Batch Normalization, and Multiclass Outputs | Jawad Alaoui</title><meta property="og:title" content="Regularization, Batch Normalization, and Multiclass Outputs" />
-<meta property="og:description" content="Regularization, Batch Normalization, and Multiclass Outputs" />
+<title>Regularization, Batch Normalization, and Multiclass Outputs · Deep Learning | Jawad Alaoui</title><meta property="og:title" content="Regularization, Batch Normalization, and Multiclass Outputs" />
+<meta property="og:description" content="Controlling variance in deep networks with L1/L2 penalties, dropout, and batch normalization, plus softmax outputs for multiclass problems." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/dl/5_regularization_batch_norm_and_multiclass/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Regularization, Batch Normalization, and Multiclass Outputs">
+<meta name="description" content="Controlling variance in deep networks with L1/L2 penalties, dropout, and batch normalization, plus softmax outputs for multiclass problems.">
 <link rel="canonical" href="https://jawad.dev/docs/dl/5_regularization_batch_norm_and_multiclass/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -751,8 +752,8 @@
 <li>batch normalization.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_regularization_overview.png" data-dark="https://jawad.dev/images/Common%20strategies%20used%20to%20reduce%20overfitting%20in%20deep%20networks.">
-  <img src="https://jawad.dev/images/dl_regularization_overview.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_regularization_overview.png" data-dark="https://jawad.dev/images/dl_regularization_overview.png">
+  <img src="https://jawad.dev/images/dl_regularization_overview.png" alt="Common strategies used to reduce overfitting in deep networks.">
 </picture>
 
 <h2 id="l1-and-l2-regularization" class=link_owner>
@@ -782,8 +783,8 @@ J_{\mathrm{reg}}(\theta) = J(\theta) + \frac{\lambda}{2m}\sum_{l=1}^{L}\|W^{[l]}
 </h2>
 <p>Dropout randomly deactivates neurons during training. This prevents the network from relying too heavily on one specific pathway.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_dropout.png" data-dark="https://jawad.dev/images/Dropout%20regularization%20randomly%20removes%20units%20during%20training%20to%20improve%20generalization.">
-  <img src="https://jawad.dev/images/dl_dropout.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_dropout.png" data-dark="https://jawad.dev/images/dl_dropout.png">
+  <img src="https://jawad.dev/images/dl_dropout.png" alt="Dropout regularization randomly removes units during training to improve generalization.">
 </picture>
 
 <p>Key points:</p>
@@ -807,8 +808,8 @@ J_{\mathrm{reg}}(\theta) = J(\theta) + \frac{\lambda}{2m}\sum_{l=1}^{L}\|W^{[l]}
 </h2>
 <p>Batch normalization stabilizes intermediate activations by normalizing them inside mini-batches, then learning a scale and shift afterward.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_batch_normalization.png" data-dark="https://jawad.dev/images/Batch%20normalization%20standardizes%20activations%20to%20improve%20training%20stability.">
-  <img src="https://jawad.dev/images/dl_batch_normalization.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_batch_normalization.png" data-dark="https://jawad.dev/images/dl_batch_normalization.png">
+  <img src="https://jawad.dev/images/dl_batch_normalization.png" alt="Batch normalization standardizes activations to improve training stability.">
 </picture>
 
 <p>Its main benefits are:</p>
@@ -836,8 +837,8 @@ y = \gamma \hat z + \beta.
 \mathrm{softmax}(z_i) = \frac{e^{z_i}}{\sum_j e^{z_j}}
 \]<p>This is typically paired with <strong>cross-entropy loss</strong> for multi-class learning.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_softmax.png" data-dark="https://jawad.dev/images/Softmax%20converts%20logits%20into%20class%20probabilities%20for%20multi-class%20classification.">
-  <img src="https://jawad.dev/images/dl_softmax.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_softmax.png" data-dark="https://jawad.dev/images/dl_softmax.png">
+  <img src="https://jawad.dev/images/dl_softmax.png" alt="Softmax converts logits into class probabilities for multi-class classification.">
 </picture>
 
 <h2 id="summary" class=link_owner>

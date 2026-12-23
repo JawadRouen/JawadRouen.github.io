@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Density-Based Clustering and Practical Guidance | Jawad Alaoui</title><meta property="og:title" content="Density-Based Clustering and Practical Guidance" />
-<meta property="og:description" content="Density-Based Clustering and Practical Guidance" />
+<title>Density-Based Clustering and Practical Guidance · Clustering Techniques | Jawad Alaoui</title><meta property="og:title" content="Density-Based Clustering and Practical Guidance" />
+<meta property="og:description" content="DBSCAN and OPTICS: density-based clusters without fixing K, parameters that matter, and guidance for choosing a clustering method." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/clustering/4_density_based_clustering_and_practical_guidance/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Density-Based Clustering and Practical Guidance">
+<meta name="description" content="DBSCAN and OPTICS: density-based clusters without fixing K, parameters that matter, and guidance for choosing a clustering method.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/clustering/4_density_based_clustering_and_practical_guidance/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -752,8 +753,8 @@
 <li>a <strong>noise point</strong> is not density-reachable from any core point.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dbscan_density_clusters.png" data-dark="https://jawad.dev/images/DBSCAN%20can%20discover%20arbitrary%20cluster%20shapes%20and%20isolate%20noise%20points.">
-  <img src="https://jawad.dev/images/dbscan_density_clusters.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dbscan_density_clusters.png" data-dark="https://jawad.dev/images/dbscan_density_clusters.png">
+  <img src="https://jawad.dev/images/dbscan_density_clusters.png" alt="DBSCAN can discover arbitrary cluster shapes and isolate noise points.">
 </picture>
 
 <p>This is one of DBSCAN's biggest strengths: it can find irregular shapes and mark outliers explicitly.</p>
@@ -773,8 +774,8 @@
 </ul>
 <p>Those outputs are visualized with a reachability plot, where valleys indicate cluster structure.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/optics_reachability.png" data-dark="https://jawad.dev/images/OPTICS%20reveals%20cluster%20structure%20through%20valleys%20in%20the%20reachability%20plot.">
-  <img src="https://jawad.dev/images/optics_reachability.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/optics_reachability.png" data-dark="https://jawad.dev/images/optics_reachability.png">
+  <img src="https://jawad.dev/images/optics_reachability.png" alt="OPTICS reveals cluster structure through valleys in the reachability plot.">
 </picture>
 
 <p>OPTICS is especially useful when density varies across the dataset and a single global \(\varepsilon\) would be too restrictive.</p>
@@ -800,8 +801,8 @@
 <li>and external labels when some benchmark information exists.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/clustering_python_example.png" data-dark="https://jawad.dev/images/Different%20clustering%20methods%20can%20produce%20noticeably%20different%20partitions%20on%20the%20same%20dataset.">
-  <img src="https://jawad.dev/images/clustering_python_example.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/clustering_python_example.png" data-dark="https://jawad.dev/images/clustering_python_example.png">
+  <img src="https://jawad.dev/images/clustering_python_example.png" alt="Different clustering methods can produce noticeably different partitions on the same dataset.">
 </picture>
 
 <h2 id="which-method-should-you-reach-for" class=link_owner>

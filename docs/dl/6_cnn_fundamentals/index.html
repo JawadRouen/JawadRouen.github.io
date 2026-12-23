@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>CNN Fundamentals | Jawad Alaoui</title><meta property="og:title" content="CNN Fundamentals" />
-<meta property="og:description" content="CNN Fundamentals" />
+<title>CNN Fundamentals · Deep Learning | Jawad Alaoui</title><meta property="og:title" content="CNN Fundamentals" />
+<meta property="og:description" content="Convolutional networks for images: filters and feature detection, stride, padding, pooling, and why local connectivity beats fully connected layers." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/dl/6_cnn_fundamentals/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="CNN Fundamentals">
+<meta name="description" content="Convolutional networks for images: filters and feature detection, stride, padding, pooling, and why local connectivity beats fully connected layers.">
 <link rel="canonical" href="https://jawad.dev/docs/dl/6_cnn_fundamentals/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -749,8 +750,8 @@
 </ul>
 <p>CNNs solve this by exploiting spatial structure directly.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_cnn_intro.png" data-dark="https://jawad.dev/images/CNNs%20use%20local%20connectivity%20and%20shared%20filters%20to%20handle%20image%20structure%20efficiently.">
-  <img src="https://jawad.dev/images/dl_cnn_intro.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_cnn_intro.png" data-dark="https://jawad.dev/images/dl_cnn_intro.png">
+  <img src="https://jawad.dev/images/dl_cnn_intro.png" alt="CNNs use local connectivity and shared filters to handle image structure efficiently.">
 </picture>
 
 <h2 id="two-core-cnn-ideas" class=link_owner>
@@ -780,8 +781,8 @@
 </h2>
 <p>A <strong>filter</strong> or <strong>kernel</strong> slides across the image and responds strongly when a certain pattern appears.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_cnn_filters.png" data-dark="https://jawad.dev/images/CNN%20filters%20learn%20patterns%20such%20as%20horizontal%20and%20vertical%20edges.">
-  <img src="https://jawad.dev/images/dl_cnn_filters.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_cnn_filters.png" data-dark="https://jawad.dev/images/dl_cnn_filters.png">
+  <img src="https://jawad.dev/images/dl_cnn_filters.png" alt="CNN filters learn patterns such as horizontal and vertical edges.">
 </picture>
 
 <p>Early filters often resemble edge detectors. Deeper filters become more abstract because they operate on feature maps created by earlier layers.</p>
@@ -800,8 +801,8 @@
 <li><strong>padding</strong></li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_conv_hyperparameters.png" data-dark="https://jawad.dev/images/Stride%20and%20padding%20change%20the%20output%20size%20and%20how%20much%20border%20information%20is%20kept.">
-  <img src="https://jawad.dev/images/dl_conv_hyperparameters.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_conv_hyperparameters.png" data-dark="https://jawad.dev/images/dl_conv_hyperparameters.png">
+  <img src="https://jawad.dev/images/dl_conv_hyperparameters.png" alt="Stride and padding change the output size and how much border information is kept.">
 </picture>
 
 <ul>
@@ -823,8 +824,8 @@ n_{\mathrm{out}} = \left\lfloor \frac{n_{\mathrm{in}} + 2p - f}{s} \right\rfloor
 </h2>
 <p>Real images usually have multiple channels, such as RGB. A convolutional filter therefore spans not only height and width, but also depth.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_conv_volume.png" data-dark="https://jawad.dev/images/Convolution%20over%20RGB%20images%20uses%20filters%20that%20extend%20across%20all%20channels.">
-  <img src="https://jawad.dev/images/dl_conv_volume.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_conv_volume.png" data-dark="https://jawad.dev/images/dl_conv_volume.png">
+  <img src="https://jawad.dev/images/dl_conv_volume.png" alt="Convolution over RGB images uses filters that extend across all channels.">
 </picture>
 
 <p>If we apply many filters, we produce many output feature maps, which increases the depth of the next representation.</p>
@@ -839,8 +840,8 @@ n_{\mathrm{out}} = \left\lfloor \frac{n_{\mathrm{in}} + 2p - f}{s} \right\rfloor
 </h2>
 <p>Pooling layers reduce spatial size while keeping the most important information.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_max_pooling.png" data-dark="https://jawad.dev/images/Max%20pooling%20keeps%20dominant%20local%20activations%20while%20reducing%20spatial%20resolution.">
-  <img src="https://jawad.dev/images/dl_max_pooling.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_max_pooling.png" data-dark="https://jawad.dev/images/dl_max_pooling.png">
+  <img src="https://jawad.dev/images/dl_max_pooling.png" alt="Max pooling keeps dominant local activations while reducing spatial resolution.">
 </picture>
 
 <p><strong>Max pooling</strong> is the most common example:</p>

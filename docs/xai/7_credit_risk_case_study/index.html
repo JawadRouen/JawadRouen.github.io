@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Credit Risk Case Study | Jawad Alaoui</title><meta property="og:title" content="Credit Risk Case Study" />
-<meta property="og:description" content="Credit Risk Case Study" />
+<title>Credit Risk Case Study · Explainability in AI | Jawad Alaoui</title><meta property="og:title" content="Credit Risk Case Study" />
+<meta property="og:description" content="One credit-risk model studied through several explainability lenses: global importance, feature effects, and individual cases." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/xai/7_credit_risk_case_study/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Credit Risk Case Study">
+<meta name="description" content="One credit-risk model studied through several explainability lenses: global importance, feature effects, and individual cases.">
 <link rel="canonical" href="https://jawad.dev/docs/xai/7_credit_risk_case_study/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -760,13 +761,13 @@
 </h2>
 <p>The notebook first computes permutation importance on the held-out data and then compares it with LOFO retraining.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_permutation_importance.png" data-dark="https://jawad.dev/images/Permutation%20importance%20shows%20how%20test%20performance%20changes%20when%20features%20are%20shuffled.">
-  <img src="https://jawad.dev/images/xai_credit_permutation_importance.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_permutation_importance.png" data-dark="https://jawad.dev/images/xai_credit_permutation_importance.png">
+  <img src="https://jawad.dev/images/xai_credit_permutation_importance.png" alt="Permutation importance shows how test performance changes when features are shuffled.">
 </picture>
 
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_lofo_scores.png" data-dark="https://jawad.dev/images/LOFO%20importance%20retrains%20without%20each%20feature%20to%20measure%20its%20contribution%20more%20directly.">
-  <img src="https://jawad.dev/images/xai_credit_lofo_scores.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_lofo_scores.png" data-dark="https://jawad.dev/images/xai_credit_lofo_scores.png">
+  <img src="https://jawad.dev/images/xai_credit_lofo_scores.png" alt="LOFO importance retrains without each feature to measure its contribution more directly.">
 </picture>
 
 <p>These two views answer a similar question, but they do not measure importance in exactly the same way. Looking at both is often more informative than trusting a single ranking.</p>
@@ -780,13 +781,13 @@
 </h2>
 <p>A ranking alone does not tell us how a feature changes the prediction. That is why the notebook next draws ICE and PDP views.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_duration_ice.png" data-dark="https://jawad.dev/images/ICE%20curves%20reveal%20how%20changing%20loan%20duration%20affects%20predictions%20for%20individual%20people.">
-  <img src="https://jawad.dev/images/xai_credit_duration_ice.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_duration_ice.png" data-dark="https://jawad.dev/images/xai_credit_duration_ice.png">
+  <img src="https://jawad.dev/images/xai_credit_duration_ice.png" alt="ICE curves reveal how changing loan duration affects predictions for individual people.">
 </picture>
 
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_age_pdp.png" data-dark="https://jawad.dev/images/A%20PDP%20summarizes%20the%20average%20effect%20of%20age%20on%20predicted%20credit%20risk.">
-  <img src="https://jawad.dev/images/xai_credit_age_pdp.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_age_pdp.png" data-dark="https://jawad.dev/images/xai_credit_age_pdp.png">
+  <img src="https://jawad.dev/images/xai_credit_age_pdp.png" alt="A PDP summarizes the average effect of age on predicted credit risk.">
 </picture>
 
 <p>This is a good workflow lesson:</p>
@@ -808,8 +809,8 @@
 <li>SHAP decomposes the prediction into a base value plus feature contributions.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_shap_waterfall.png" data-dark="https://jawad.dev/images/A%20SHAP%20waterfall%20plot%20decomposes%20one%20credit-risk%20prediction%20into%20feature-level%20contributions.">
-  <img src="https://jawad.dev/images/xai_credit_shap_waterfall.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/xai_credit_shap_waterfall.png" data-dark="https://jawad.dev/images/xai_credit_shap_waterfall.png">
+  <img src="https://jawad.dev/images/xai_credit_shap_waterfall.png" alt="A SHAP waterfall plot decomposes one credit-risk prediction into feature-level contributions.">
 </picture>
 
 <p>At this point we are no longer asking how the model behaves on average. We are asking why one applicant received one score.</p>

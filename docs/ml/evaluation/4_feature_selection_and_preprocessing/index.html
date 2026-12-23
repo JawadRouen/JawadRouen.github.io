@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Feature Selection and Preprocessing | Jawad Alaoui</title><meta property="og:title" content="Feature Selection and Preprocessing" />
-<meta property="og:description" content="Feature Selection and Preprocessing" />
+<title>Feature Selection and Preprocessing · Model Evaluation and Feature Selection | Jawad Alaoui</title><meta property="og:title" content="Feature Selection and Preprocessing" />
+<meta property="og:description" content="Wrapper, filter, and embedded feature selection, preprocessing order, and external validation to avoid optimistic estimates." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/evaluation/4_feature_selection_and_preprocessing/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Feature Selection and Preprocessing">
+<meta name="description" content="Wrapper, filter, and embedded feature selection, preprocessing order, and external validation to avoid optimistic estimates.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/evaluation/4_feature_selection_and_preprocessing/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -758,8 +759,8 @@
 </h2>
 <p>Most feature-selection methods fall into three families:</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/feature_selection_families.png" data-dark="https://jawad.dev/images/Filter,%20wrapper,%20and%20embedded%20feature-selection%20families.">
-  <img src="https://jawad.dev/images/feature_selection_families.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/feature_selection_families.png" data-dark="https://jawad.dev/images/feature_selection_families.png">
+  <img src="https://jawad.dev/images/feature_selection_families.png" alt="Filter, wrapper, and embedded feature-selection families.">
 </picture>
 
 <ul>
@@ -788,8 +789,8 @@
 \mathrm{VIF}_j = \frac{1}{1 - R_j^2}.
 \]<p>Large VIF values signal that a feature is explained too well by the others.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/collinearity_vif.png" data-dark="https://jawad.dev/images/Variance%20inflation%20factors%20reveal%20multicollinearity%20among%20predictors.">
-  <img src="https://jawad.dev/images/collinearity_vif.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/collinearity_vif.png" data-dark="https://jawad.dev/images/collinearity_vif.png">
+  <img src="https://jawad.dev/images/collinearity_vif.png" alt="Variance inflation factors reveal multicollinearity among predictors.">
 </picture>
 
 <h2 id="filter-methods" class=link_owner>
@@ -823,8 +824,8 @@
 <li><strong>Elastic Net</strong>: mixes ridge and lasso behavior</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/ridge_lasso_comparison.png" data-dark="https://jawad.dev/images/Ridge%20shrinks%20coefficients%20smoothly,%20while%20lasso%20can%20zero%20some%20of%20them%20out.">
-  <img src="https://jawad.dev/images/ridge_lasso_comparison.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/ridge_lasso_comparison.png" data-dark="https://jawad.dev/images/ridge_lasso_comparison.png">
+  <img src="https://jawad.dev/images/ridge_lasso_comparison.png" alt="Ridge shrinks coefficients smoothly, while lasso can zero some of them out.">
 </picture>
 
 <p>These methods are especially useful when predictors are numerous or correlated.</p>

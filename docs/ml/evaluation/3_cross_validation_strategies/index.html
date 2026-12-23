@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Cross-Validation Strategies | Jawad Alaoui</title><meta property="og:title" content="Cross-Validation Strategies" />
-<meta property="og:description" content="Cross-Validation Strategies" />
+<title>Cross-Validation Strategies · Model Evaluation and Feature Selection | Jawad Alaoui</title><meta property="og:title" content="Cross-Validation Strategies" />
+<meta property="og:description" content="k-fold, leave-one-out, stratified, and time-series cross-validation: estimating model performance more reliably than a single split." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/evaluation/3_cross_validation_strategies/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Cross-Validation Strategies">
+<meta name="description" content="k-fold, leave-one-out, stratified, and time-series cross-validation: estimating model performance more reliably than a single split.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/evaluation/3_cross_validation_strategies/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -761,8 +762,8 @@
 \mathrm{CV} = \frac{1}{k}\sum_{i=1}^{k} M_i,
 \]<p>where \(M_i\) is the metric computed on fold \(i\).</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/cross_validation_folds.png" data-dark="https://jawad.dev/images/k-fold%20cross-validation%20cycles%20through%20multiple%20train-validation%20splits.">
-  <img src="https://jawad.dev/images/cross_validation_folds.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/cross_validation_folds.png" data-dark="https://jawad.dev/images/cross_validation_folds.png">
+  <img src="https://jawad.dev/images/cross_validation_folds.png" alt="k-fold cross-validation cycles through multiple train-validation splits.">
 </picture>
 
 <p>Typical choices are \(k=5\) or \(k=10\). They usually balance bias, variance, and computation well.</p>
@@ -806,8 +807,8 @@
 <li>then roll or expand the window forward.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/time_series_cv.png" data-dark="https://jawad.dev/images/Time-series%20cross-validation%20keeps%20the%20temporal%20order%20of%20observations.">
-  <img src="https://jawad.dev/images/time_series_cv.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/time_series_cv.png" data-dark="https://jawad.dev/images/time_series_cv.png">
+  <img src="https://jawad.dev/images/time_series_cv.png" alt="Time-series cross-validation keeps the temporal order of observations.">
 </picture>
 
 <p>This avoids one of the most serious forms of leakage: using future information to predict the past.</p>

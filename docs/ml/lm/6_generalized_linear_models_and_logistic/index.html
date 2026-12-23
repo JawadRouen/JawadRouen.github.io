@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Generalized Linear Models (GLM) and Logistic Regression | Jawad Alaoui</title><meta property="og:title" content="Generalized Linear Models (GLM) and Logistic Regression" />
-<meta property="og:description" content="Generalized Linear Models (GLM) and Logistic Regression" />
+<title>Generalized Linear Models (GLM) and Logistic Regression · Linear modeling | Jawad Alaoui</title><meta property="og:title" content="Generalized Linear Models (GLM) and Logistic Regression" />
+<meta property="og:description" content="Generalized linear models beyond the normal distribution: link functions, maximum likelihood, and logistic regression for binary outcomes." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/lm/6_generalized_linear_models_and_logistic/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Generalized Linear Models (GLM) and Logistic Regression">
+<meta name="description" content="Generalized linear models beyond the normal distribution: link functions, maximum likelihood, and logistic regression for binary outcomes.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/lm/6_generalized_linear_models_and_logistic/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -860,8 +861,8 @@ E(Y) = g^{-1}(Xa)
   </tbody>
 </table>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/link_functions.png" data-dark="https://jawad.dev/images/Visualization%20of%20common%20link%20functions">
-  <img src="https://jawad.dev/images/link_functions.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/link_functions.png" data-dark="https://jawad.dev/images/link_functions.png">
+  <img src="https://jawad.dev/images/link_functions.png" alt="Visualization of common link functions">
 </picture>
 
 <hr>
@@ -932,8 +933,8 @@ g(\mu) = \log\left(\frac{\mu}{1 - \mu}\right) = \log\left(\frac{p}{1 - p}\right)
 \mu = g^{-1}(\eta) = \frac{\exp(\eta)}{1 + \exp(\eta)} = \frac{1}{1 + \exp(-\eta)}
 \]<p>This maps the linear predictor \(\eta\) back to a probability in \([0, 1]\).</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/logistic_function.png" data-dark="https://jawad.dev/images/The%20sigmoid/logistic%20curve">
-  <img src="https://jawad.dev/images/logistic_function.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/logistic_function.png" data-dark="https://jawad.dev/images/logistic_function.png">
+  <img src="https://jawad.dev/images/logistic_function.png" alt="The sigmoid/logistic curve">
 </picture>
 
 <hr>
@@ -958,8 +959,8 @@ p_i = P(Y_i = 1 \mid X_i) = \frac{\exp(a_0 + a_1 X_{i1} + \ldots + a_p X_{ip})}{
 <li>\(\exp(a_j)\): The <strong>odds ratio</strong> associated with a one-unit increase in \(X_j\)</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/logistic_regression_fit.png" data-dark="https://jawad.dev/images/Logistic%20regression%20fit%20to%20binary%20data">
-  <img src="https://jawad.dev/images/logistic_regression_fit.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/logistic_regression_fit.png" data-dark="https://jawad.dev/images/logistic_regression_fit.png">
+  <img src="https://jawad.dev/images/logistic_regression_fit.png" alt="Logistic regression fit to binary data">
 </picture>
 
 <hr>
@@ -1059,8 +1060,8 @@ If \(\exp(a_1) = 2.5\), then a one-unit increase in \(X_1\) <strong>multiplies t
 \eta = a_0 + a_1 X_1 + \ldots + a_p X_p = 0
 \]<p>For two predictors, this defines a <strong>line</strong> in the feature space.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_boundary.png" data-dark="https://jawad.dev/images/Logistic%20regression%20decision%20boundary">
-  <img src="https://jawad.dev/images/decision_boundary.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/decision_boundary.png" data-dark="https://jawad.dev/images/decision_boundary.png">
+  <img src="https://jawad.dev/images/decision_boundary.png" alt="Logistic regression decision boundary">
 </picture>
 
 <hr>
@@ -1123,8 +1124,8 @@ D = -2 \ell(a)
 <li><strong>F1-Score</strong>: Harmonic mean of precision and recall</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/confusion_matrix.png" data-dark="https://jawad.dev/images/Confusion%20matrix%20and%20derived%20metrics">
-  <img src="https://jawad.dev/images/confusion_matrix.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/confusion_matrix.png" data-dark="https://jawad.dev/images/confusion_matrix.png">
+  <img src="https://jawad.dev/images/confusion_matrix.png" alt="Confusion matrix and derived metrics">
 </picture>
 
 <h3 id="roc-curve-and-auc" class=link_owner>
@@ -1143,8 +1144,8 @@ D = -2 \ell(a)
 <li>\(AUC > 0.8\): Generally considered good</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/roc_curve.png" data-dark="https://jawad.dev/images/ROC%20curve%20and%20AUC">
-  <img src="https://jawad.dev/images/roc_curve.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/roc_curve.png" data-dark="https://jawad.dev/images/roc_curve.png">
+  <img src="https://jawad.dev/images/roc_curve.png" alt="ROC curve and AUC">
 </picture>
 
 <hr>
@@ -1184,8 +1185,8 @@ D = -2 \ell(a)
 <li>Improves generalization to new data</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/regularized_logistic.png" data-dark="https://jawad.dev/images/Effect%20of%20regularization%20on%20decision%20boundary">
-  <img src="https://jawad.dev/images/regularized_logistic.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/regularized_logistic.png" data-dark="https://jawad.dev/images/regularized_logistic.png">
+  <img src="https://jawad.dev/images/regularized_logistic.png" alt="Effect of regularization on decision boundary">
 </picture>
 
 <hr>

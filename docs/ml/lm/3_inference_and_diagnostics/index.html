@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Inference &amp; Diagnostic | Jawad Alaoui</title><meta property="og:title" content="Inference &amp; Diagnostic" />
-<meta property="og:description" content="Inference &amp; Diagnostic" />
+<title>Inference &amp; Diagnostic · Linear modeling | Jawad Alaoui</title><meta property="og:title" content="Inference &amp; Diagnostic" />
+<meta property="og:description" content="Checking a regression model: residual plots, studentized residuals, outliers, leverage, Cook&#39;s distance, and target transformations." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/lm/3_inference_and_diagnostics/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Inference &amp; Diagnostic">
+<meta name="description" content="Checking a regression model: residual plots, studentized residuals, outliers, leverage, Cook&#39;s distance, and target transformations.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/lm/3_inference_and_diagnostics/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -759,8 +760,8 @@
 </h4>
 <p>A plot of residuals against fitted values should show <strong>no pattern</strong>. If a pattern is observed, there may be issues:</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/residuals_patterns.png" data-dark="https://jawad.dev/images/Common%20patterns%20in%20residual%20plots">
-  <img src="https://jawad.dev/images/residuals_patterns.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/residuals_patterns.png" data-dark="https://jawad.dev/images/residuals_patterns.png">
+  <img src="https://jawad.dev/images/residuals_patterns.png" alt="Common patterns in residual plots">
 </picture>
 
 <ul>
@@ -830,8 +831,8 @@ t_i = \frac{\hat{\varepsilon}_i}{\hat{\sigma}\sqrt{1 - h_{ii}}}
 <ul>
 <li>Points with \(|t_i| > 2\) or \(|t_i| > 3\) are potential outliers</li>
 <li>
-<picture class="nav_logo" data-lit="https://jawad.dev/images/outliers_detection.png" data-dark="https://jawad.dev/images/Example%20showing%20outlier%20detection%20using%20studentized%20residuals">
-  <img src="https://jawad.dev/images/outliers_detection.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/outliers_detection.png" data-dark="https://jawad.dev/images/outliers_detection.png">
+  <img src="https://jawad.dev/images/outliers_detection.png" alt="Example showing outlier detection using studentized residuals">
 </picture>
 </li>
 </ul>
@@ -881,8 +882,8 @@ Target transformation is necessary to cope with <strong>heteroscedasticity</stro
   </tbody>
 </table>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/target_transformation.png" data-dark="https://jawad.dev/images/Before%20and%20after%20transformation%20of%20house%20prices">
-  <img src="https://jawad.dev/images/target_transformation.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/target_transformation.png" data-dark="https://jawad.dev/images/target_transformation.png">
+  <img src="https://jawad.dev/images/target_transformation.png" alt="Before and after transformation of house prices">
 </picture>
 
 <p><strong>Example:</strong> Housing prices are often right-skewed. After log transformation, the distribution becomes more symmetric and residual variance is more constant.</p>
@@ -917,8 +918,8 @@ Target transformation is necessary to cope with <strong>heteroscedasticity</stro
 <p><strong>Purpose</strong>: Check normality of residuals
 <strong>Ideal</strong>: Points lie on the diagonal line</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/qq_plot.png" data-dark="https://jawad.dev/images/Q-Q%20plot%20for%20residuals">
-  <img src="https://jawad.dev/images/qq_plot.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/qq_plot.png" data-dark="https://jawad.dev/images/qq_plot.png">
+  <img src="https://jawad.dev/images/qq_plot.png" alt="Q-Q plot for residuals">
 </picture>
 
 <p>If residuals deviate from the line:</p>
@@ -988,8 +989,8 @@ D_i = \frac{\sum_{j=1}^{n}(\hat{y}_j - \hat{y}_{j(i)})^2}{p\hat{\sigma}^2}
 \[
 2\sqrt{\frac{p}{n}}
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dffits.png" data-dark="https://jawad.dev/images/DFFITS%20plot%20showing%20influential%20observations">
-  <img src="https://jawad.dev/images/dffits.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dffits.png" data-dark="https://jawad.dev/images/dffits.png">
+  <img src="https://jawad.dev/images/dffits.png" alt="DFFITS plot showing influential observations">
 </picture>
 
 <hr>

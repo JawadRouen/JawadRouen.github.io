@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Deep Networks and Optimization | Jawad Alaoui</title><meta property="og:title" content="Deep Networks and Optimization" />
-<meta property="og:description" content="Deep Networks and Optimization" />
+<title>Deep Networks and Optimization · Deep Learning | Jawad Alaoui</title><meta property="og:title" content="Deep Networks and Optimization" />
+<meta property="og:description" content="Training L-layer networks: weight initialization, mini-batch SGD, modern optimizers, and the hyperparameters that control bias and variance." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/dl/4_deep_networks_and_optimization/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Deep Networks and Optimization">
+<meta name="description" content="Training L-layer networks: weight initialization, mini-batch SGD, modern optimizers, and the hyperparameters that control bias and variance.">
 <link rel="canonical" href="https://jawad.dev/docs/dl/4_deep_networks_and_optimization/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -772,8 +773,8 @@ A^{[L]} = f(x;\theta), \qquad \theta = \{W^{[1]}, b^{[1]}, \dots, W^{[L]}, b^{[L
 <li>optimization becomes unstable.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_weight_initialization.png" data-dark="https://jawad.dev/images/Weight%20initialization%20strongly%20affects%20whether%20learning%20starts%20well.">
-  <img src="https://jawad.dev/images/dl_weight_initialization.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_weight_initialization.png" data-dark="https://jawad.dev/images/dl_weight_initialization.png">
+  <img src="https://jawad.dev/images/dl_weight_initialization.png" alt="Weight initialization strongly affects whether learning starts well.">
 </picture>
 
 <p>A key idea here is <strong>variance-preserving initialization</strong>, especially the Xavier-style approach of keeping activations and gradients on a reasonable scale across layers.</p>
@@ -784,8 +785,8 @@ A^{[L]} = f(x;\theta), \qquad \theta = \{W^{[1]}, b^{[1]}, \dots, W^{[L]}, b^{[L
 \[
 \mathrm{Var}(W) \approx \frac{2}{n_{\mathrm{in}}}.
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_xavier_initialization.png" data-dark="https://jawad.dev/images/Variance-aware%20initialization%20helps%20control%20vanishing%20and%20exploding%20gradients.">
-  <img src="https://jawad.dev/images/dl_xavier_initialization.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_xavier_initialization.png" data-dark="https://jawad.dev/images/dl_xavier_initialization.png">
+  <img src="https://jawad.dev/images/dl_xavier_initialization.png" alt="Variance-aware initialization helps control vanishing and exploding gradients.">
 </picture>
 
 <h2 id="sgd-and-mini-batches" class=link_owner>
@@ -844,8 +845,8 @@ v_t = \beta v_{t-1} + (1-\beta)\nabla_\theta J(\theta_t), \qquad \theta_{t+1} = 
 <li>initialization method.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_bias_variance.png" data-dark="https://jawad.dev/images/Bias%20and%20variance%20remain%20central%20even%20in%20deep%20learning.">
-  <img src="https://jawad.dev/images/dl_bias_variance.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/dl_bias_variance.png" data-dark="https://jawad.dev/images/dl_bias_variance.png">
+  <img src="https://jawad.dev/images/dl_bias_variance.png" alt="Bias and variance remain central even in deep learning.">
 </picture>
 
 <p>The same logic as in classical ML still applies:</p>

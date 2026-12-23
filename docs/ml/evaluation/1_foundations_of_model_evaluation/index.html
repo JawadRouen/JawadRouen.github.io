@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Foundations of Model Evaluation | Jawad Alaoui</title><meta property="og:title" content="Foundations of Model Evaluation" />
-<meta property="og:description" content="Foundations of Model Evaluation" />
+<title>Foundations of Model Evaluation · Model Evaluation and Feature Selection | Jawad Alaoui</title><meta property="og:title" content="Foundations of Model Evaluation" />
+<meta property="og:description" content="Train, validation, and test sets, the bias-variance trade-off, learning curves, and avoiding data leakage when evaluating models." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/evaluation/1_foundations_of_model_evaluation/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Foundations of Model Evaluation">
+<meta name="description" content="Train, validation, and test sets, the bias-variance trade-off, learning curves, and avoiding data leakage when evaluating models.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/evaluation/1_foundations_of_model_evaluation/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -762,8 +763,8 @@
 <li><strong>Test set</strong>: used once at the end for the final estimate of performance.</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/data_split_workflow.png" data-dark="https://jawad.dev/images/Classic%20and%20time-series%20versions%20of%20train,%20validation,%20and%20test%20splits.">
-  <img src="https://jawad.dev/images/data_split_workflow.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/data_split_workflow.png" data-dark="https://jawad.dev/images/data_split_workflow.png">
+  <img src="https://jawad.dev/images/data_split_workflow.png" alt="Classic and time-series versions of train, validation, and test splits.">
 </picture>
 
 <p>The exact proportions depend on the size of the dataset, but the principle stays the same: <strong>data used to make decisions about the model cannot also be the data used to claim final performance</strong>.</p>
@@ -801,8 +802,8 @@
 </h3>
 <p>As complexity increases, training error usually decreases. Validation error often decreases first, then rises once overfitting begins.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/learning_curve_model_complexity.png" data-dark="https://jawad.dev/images/A%20learning%20curve%20showing%20the%20effect%20of%20model%20complexity%20on%20validation%20performance.">
-  <img src="https://jawad.dev/images/learning_curve_model_complexity.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/learning_curve_model_complexity.png" data-dark="https://jawad.dev/images/learning_curve_model_complexity.png">
+  <img src="https://jawad.dev/images/learning_curve_model_complexity.png" alt="A learning curve showing the effect of model complexity on validation performance.">
 </picture>
 
 <p>This curve is a quick way to spot underfitting versus overfitting.</p>
@@ -816,8 +817,8 @@
 </h3>
 <p>Adding more data often reduces variance and narrows the gap between training and validation performance.</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/learning_curve_training_size.png" data-dark="https://jawad.dev/images/A%20learning%20curve%20showing%20how%20performance%20changes%20as%20the%20training%20set%20grows.">
-  <img src="https://jawad.dev/images/learning_curve_training_size.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/learning_curve_training_size.png" data-dark="https://jawad.dev/images/learning_curve_training_size.png">
+  <img src="https://jawad.dev/images/learning_curve_training_size.png" alt="A learning curve showing how performance changes as the training set grows.">
 </picture>
 
 <p>If the validation curve is still improving as data grows, collecting more observations may help more than tuning another parameter.</p>

@@ -10,8 +10,8 @@
 <link rel="mask-icon" href='https://jawad.dev/favicons/safari-pinned-tab.svg' color="#FFD84D">
 <link rel="shortcut icon" href='https://jawad.dev/favicons/favicon.ico'>
 <meta name="msapplication-config" content='https://jawad.dev/favicons/browserconfig.xml'>
-<title>Model Selection and Regularization | Jawad Alaoui</title><meta property="og:title" content="Model Selection and Regularization" />
-<meta property="og:description" content="Model Selection and Regularization" />
+<title>Model Selection and Regularization · Linear modeling | Jawad Alaoui</title><meta property="og:title" content="Model Selection and Regularization" />
+<meta property="og:description" content="Inference for regression coefficients, confidence intervals, adjusted R-squared, F-tests, and selecting or regularizing predictors." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jawad.dev/docs/ml/lm/5_model_selection_and_regularization/" />
 
@@ -21,8 +21,9 @@
 
 
 <link rel="stylesheet" href="https://jawad.dev/css/styles.913482eaefd88a1a7bdfd5f62117d05a65d2b4e73487bcd3d357ae718cf4d91e7502a809c38f4d3491ff97eb7157eb2a2115c8afb7b803665b5211fbc2dd8e38.css" integrity="sha512-kTSC6u/Yihp739X2IRfQWmXStOc0h7zT01eucYz02R51AqgJw49NNJH/l&#43;txV&#43;sqIRXIr7e4A2ZbUhH7wt2OOA==">
-<meta name="description" content="Model Selection and Regularization">
+<meta name="description" content="Inference for regression coefficients, confidence intervals, adjusted R-squared, F-tests, and selecting or regularizing predictors.">
 <link rel="canonical" href="https://jawad.dev/docs/ml/lm/5_model_selection_and_regularization/">
+<link rel="alternate" type="application/rss+xml" title="Jawad Alaoui — Blog" href="https://jawad.dev/index.xml">
 
 </head>
 <body class="page-page" id="pagetop">
@@ -805,8 +806,8 @@ t_j = \frac{\hat{a}_j}{s_{\hat{a}_j}} \sim t_{n-p}
 <li>Typically use \(\alpha = 0.05\) (5%) or \(\alpha = 0.01\) (1%)</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/t_test_coefficient.png" data-dark="https://jawad.dev/images/Student%27s%20t-distribution%20and%20rejection%20regions">
-  <img src="https://jawad.dev/images/t_test_coefficient.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/t_test_coefficient.png" data-dark="https://jawad.dev/images/t_test_coefficient.png">
+  <img src="https://jawad.dev/images/t_test_coefficient.png" alt="Student&#39;s t-distribution and rejection regions">
 </picture>
 
 <hr>
@@ -853,8 +854,8 @@ We are \((1-\alpha) \times 100\%\) confident that the true parameter \(a_j\) lie
 \[
 s_{\hat{y}} = \hat{\sigma} \sqrt{x_{\text{new}}^T (X^T X)^{-1} x_{\text{new}}}
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/confidence_bands.png" data-dark="https://jawad.dev/images/Confidence%20bands%20around%20the%20regression%20line%20%28hyperbolic%20shape%29">
-  <img src="https://jawad.dev/images/confidence_bands.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/confidence_bands.png" data-dark="https://jawad.dev/images/confidence_bands.png">
+  <img src="https://jawad.dev/images/confidence_bands.png" alt="Confidence bands around the regression line (hyperbolic shape)">
 </picture>
 
 <p><strong>Note:</strong> In simple linear regression, confidence bands have a <strong>hyperbolic shape</strong>, wider at the extremes of the data range.</p>
@@ -897,8 +898,8 @@ R^2 = 1 - \frac{\text{SSE}}{\text{SST}}
 <li>Still has limitations (not a likelihood-based criterion)</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/r2_vs_adjusted_r2.png" data-dark="https://jawad.dev/images/Comparison%20of%20R%C2%B2%20and%20adjusted%20R%C2%B2%20as%20predictors%20are%20added">
-  <img src="https://jawad.dev/images/r2_vs_adjusted_r2.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/r2_vs_adjusted_r2.png" data-dark="https://jawad.dev/images/r2_vs_adjusted_r2.png">
+  <img src="https://jawad.dev/images/r2_vs_adjusted_r2.png" alt="Comparison of R² and adjusted R² as predictors are added">
 </picture>
 
 <hr>
@@ -915,8 +916,8 @@ R^2 = 1 - \frac{\text{SSE}}{\text{SST}}
 \[
 F = \frac{S_1 / d_1}{S_2 / d_2} \sim F(d_1, d_2)
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/f_distribution.png" data-dark="https://jawad.dev/images/F-distribution%20for%20various%20degrees%20of%20freedom">
-  <img src="https://jawad.dev/images/f_distribution.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/f_distribution.png" data-dark="https://jawad.dev/images/f_distribution.png">
+  <img src="https://jawad.dev/images/f_distribution.png" alt="F-distribution for various degrees of freedom">
 </picture>
 
 <p><strong>Properties:</strong></p>
@@ -962,8 +963,8 @@ F_{\text{obs}} = \frac{\text{MSR}}{\text{MSE}} = \frac{\text{SSR}/1}{\text{SSE}/
 \[
 F_{\text{obs}} \sim F(1, n-2)
 \]
-<picture class="nav_logo" data-lit="https://jawad.dev/images/anova_table.png" data-dark="https://jawad.dev/images/ANOVA%20table%20showing%20decomposition%20of%20variance">
-  <img src="https://jawad.dev/images/anova_table.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/anova_table.png" data-dark="https://jawad.dev/images/anova_table.png">
+  <img src="https://jawad.dev/images/anova_table.png" alt="ANOVA table showing decomposition of variance">
 </picture>
 
 <h3 id="relationship-to-r" class=link_owner>
@@ -1014,8 +1015,8 @@ F = \frac{(\text{SSE}_1 - \text{SSE}_2) / (p_2 - p_1)}{\text{SSE}_2 / (n - p_2)}
 <li>Small \(F\) → Fail to reject \(H_0\) → The additional predictors are not justified</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/nested_models_test.png" data-dark="https://jawad.dev/images/Illustration%20of%20nested%20model%20comparison">
-  <img src="https://jawad.dev/images/nested_models_test.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/nested_models_test.png" data-dark="https://jawad.dev/images/nested_models_test.png">
+  <img src="https://jawad.dev/images/nested_models_test.png" alt="Illustration of nested model comparison">
 </picture>
 
 <hr>
@@ -1085,8 +1086,8 @@ Combines forward selection and backward elimination:</p>
 <p><strong>Pros:</strong> More flexible than forward or backward alone
 <strong>Cons:</strong> Still greedy, no guarantee of finding the optimal model</p>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/stepwise_selection.png" data-dark="https://jawad.dev/images/Flowchart%20of%20stepwise%20regression">
-  <img src="https://jawad.dev/images/stepwise_selection.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/stepwise_selection.png" data-dark="https://jawad.dev/images/stepwise_selection.png">
+  <img src="https://jawad.dev/images/stepwise_selection.png" alt="Flowchart of stepwise regression">
 </picture>
 
 <hr>
@@ -1138,8 +1139,8 @@ Combines forward selection and backward elimination:</p>
 <li>Both are useful; often compare multiple criteria</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/aic_bic_comparison.png" data-dark="https://jawad.dev/images/Model%20complexity%20vs%20AIC/BIC%20trade-off">
-  <img src="https://jawad.dev/images/aic_bic_comparison.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/aic_bic_comparison.png" data-dark="https://jawad.dev/images/aic_bic_comparison.png">
+  <img src="https://jawad.dev/images/aic_bic_comparison.png" alt="Model complexity vs AIC/BIC trade-off">
 </picture>
 
 <hr>
@@ -1204,8 +1205,8 @@ Combines forward selection and backward elimination:</p>
 <li><strong>Collect more data</strong> (if possible)</li>
 </ol>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/collinearity_vif.png" data-dark="https://jawad.dev/images/VIF%20values%20highlighting%20collinearity%20issues">
-  <img src="https://jawad.dev/images/collinearity_vif.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/collinearity_vif.png" data-dark="https://jawad.dev/images/collinearity_vif.png">
+  <img src="https://jawad.dev/images/collinearity_vif.png" alt="VIF values highlighting collinearity issues">
 </picture>
 
 <hr>
@@ -1251,8 +1252,8 @@ Combines forward selection and backward elimination:</p>
 <li>No closed-form solution (requires optimization algorithms)</li>
 </ul>
 
-<picture class="nav_logo" data-lit="https://jawad.dev/images/ridge_lasso_comparison.png" data-dark="https://jawad.dev/images/Ridge%20vs%20Lasso:%20shrinkage%20patterns">
-  <img src="https://jawad.dev/images/ridge_lasso_comparison.png" alt="">
+<picture class="nav_logo" data-lit="https://jawad.dev/images/ridge_lasso_comparison.png" data-dark="https://jawad.dev/images/ridge_lasso_comparison.png">
+  <img src="https://jawad.dev/images/ridge_lasso_comparison.png" alt="Ridge vs Lasso: shrinkage patterns">
 </picture>
 
 <p><strong>Choosing \(\lambda\):</strong>
